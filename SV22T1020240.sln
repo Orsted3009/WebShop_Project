@@ -1,0 +1,71 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SV22T1020240.Admin", "SV22T1020240.Admin\SV22T1020240.Admin.csproj", "{A3A33F06-A90D-4A57-B38C-E4BBB215883E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SV22T1020240.Shop", "SV22T1020240.Shop\SV22T1020240.Shop.csproj", "{26E55642-B1D4-4D98-AA78-26DE8ADC7131}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SV22T1020240.Models", "SV22T1020240.Models\SV22T1020240.Models.csproj", "{AA56686A-A742-42AD-86EF-CAE1DECE36DC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SV22T1020240.DataLayers", "SV22T1020240.DataLayers\SV22T1020240.DataLayers.csproj", "{9CCFFBBE-E555-435F-8D28-0EC88806A57F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Libraries", "Libraries", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Notes", "Notes", "{F610D434-0F84-482E-9678-58907F504759}"
+	ProjectSection(SolutionItems) = preProject
+		log.md = log.md
+		text.md = text.md
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Applications", "Applications", "{01C2E880-427C-46C3-BC98-C0031E58854F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SV22T1020240.BusinessLayers", "SV22T1020240.BusinessLayers\SV22T1020240.BusinessLayers.csproj", "{48271B03-FA1B-49DF-A599-35A1141A14A5}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{8EC462FD-D22E-90A8-E5CE-7E832BA40C5D}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A3A33F06-A90D-4A57-B38C-E4BBB215883E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A3A33F06-A90D-4A57-B38C-E4BBB215883E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A3A33F06-A90D-4A57-B38C-E4BBB215883E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A3A33F06-A90D-4A57-B38C-E4BBB215883E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{26E55642-B1D4-4D98-AA78-26DE8ADC7131}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26E55642-B1D4-4D98-AA78-26DE8ADC7131}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26E55642-B1D4-4D98-AA78-26DE8ADC7131}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26E55642-B1D4-4D98-AA78-26DE8ADC7131}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AA56686A-A742-42AD-86EF-CAE1DECE36DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AA56686A-A742-42AD-86EF-CAE1DECE36DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AA56686A-A742-42AD-86EF-CAE1DECE36DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AA56686A-A742-42AD-86EF-CAE1DECE36DC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9CCFFBBE-E555-435F-8D28-0EC88806A57F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CCFFBBE-E555-435F-8D28-0EC88806A57F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CCFFBBE-E555-435F-8D28-0EC88806A57F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CCFFBBE-E555-435F-8D28-0EC88806A57F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{48271B03-FA1B-49DF-A599-35A1141A14A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{48271B03-FA1B-49DF-A599-35A1141A14A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{48271B03-FA1B-49DF-A599-35A1141A14A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{48271B03-FA1B-49DF-A599-35A1141A14A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A3A33F06-A90D-4A57-B38C-E4BBB215883E} = {01C2E880-427C-46C3-BC98-C0031E58854F}
+		{26E55642-B1D4-4D98-AA78-26DE8ADC7131} = {01C2E880-427C-46C3-BC98-C0031E58854F}
+		{AA56686A-A742-42AD-86EF-CAE1DECE36DC} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{9CCFFBBE-E555-435F-8D28-0EC88806A57F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{48271B03-FA1B-49DF-A599-35A1141A14A5} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A78ED6EE-E837-4E6B-913C-25FFE1C27964}
+	EndGlobalSection
+EndGlobal

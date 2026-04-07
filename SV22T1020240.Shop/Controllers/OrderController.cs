@@ -15,13 +15,13 @@ namespace SV22T1020240.Shop.Controllers
             var cart = ShoppingCartHelper.GetShoppingCart();
             if (cart == null || cart.Count == 0)
             {
-                return RedirectToAction("Index", "Cart"); // Giỏ trống thì đá về trang Giỏ hàng
+                return RedirectToAction("Index", "Cart"); // Giỏ trống thì cho về trang Giỏ hàng
             }
 
             // 2. Lấy thông tin khách hàng để điền sẵn vào Form địa chỉ
             var userData = User.GetUserData();
 
-            // BỔ SUNG LỚP BẢO VỆ: Kiểm tra null để diệt Warning
+            // BỔ SUNG LỚP BẢO VỆ: Kiểm tra null để clear Warning
             if (userData == null || string.IsNullOrEmpty(userData.Email))
             {
                 return RedirectToAction("Login", "Account");

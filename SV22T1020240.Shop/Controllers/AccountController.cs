@@ -30,18 +30,14 @@ namespace SV22T1020240.Shop.Controllers
                 ModelState.AddModelError("Error", "Vui lòng nhập đầy đủ Email và Mật khẩu");
                 return View();
             }
-
             // 1. Kiểm tra tài khoản và mật khẩu
-            // 🔐 BẢO MẬT: Băm mật khẩu người dùng nhập vào để so sánh với mã MD5 trong DB
             string hashedPassword = CryptHelper.HashMD5(password);
             bool isValid = await PartnerDataService.VerifyCustomerPasswordAsync(email, hashedPassword);
-
             if (!isValid)
             {
                 ModelState.AddModelError("Error", "Email hoặc mật khẩu không chính xác!");
                 return View();
             }
-
             // 2. Lấy thông tin khách hàng
             var customer = await PartnerDataService.GetCustomerByEmailAsync(email);
             if (customer == null)
@@ -49,14 +45,12 @@ namespace SV22T1020240.Shop.Controllers
                 ModelState.AddModelError("Error", "Tài khoản không tồn tại!");
                 return View();
             }
-
             // 3. Kiểm tra xem tài khoản có bị khóa không
             if (customer.IsLocked)
             {
                 ModelState.AddModelError("Error", "Tài khoản của bạn đã bị khóa. Vui lòng liên hệ quản trị viên!");
                 return View();
             }
-
             // 4. Tạo thông tin lưu vào Cookie (Sử dụng WebUserData đã copy từ Admin)
             var userData = new WebUserData()
             {
@@ -67,7 +61,6 @@ namespace SV22T1020240.Shop.Controllers
                 Photo = "nophoto.png",
                 Roles = new List<string>() { "Customer" }
             };
-
             // 5. Ghi nhận đăng nhập
             await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, userData.CreatePrincipal());
 
